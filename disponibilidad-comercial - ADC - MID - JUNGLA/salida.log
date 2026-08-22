@@ -1,0 +1,268 @@
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+                                                                                            INICIO DEL PROGRAMA                                                                                           
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[ExcelRow: 2] emp_RSocial: WINTELECOMSAC
+https://serviciosweb.osiptel.gob.pe/ConsultaSIRT/Buscar/FrmVerTarifa.aspx?pTarifa=306582
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Posiciones de encabezados encontradas. Continuando con las filas de datos.
+ :::::::: INICIO: CORREGIR UBICACIONES SIN RELACIÓN CON LOS DEMÁS UBIGEOS ::::::::
+PROCESO UBICACIÓN SIN RELACIÓN 
+arrayRepeticionesDeDepas: Counter({'LA LIBERTAD': 7, 'LIMA': 6, 'LAMBAYEQUE': 5, 'CAJAMARCA': 3, 'HUANCAVELICA': 3, 'PIURA': 3, 'ANCASH': 2, 'APURÍMAC': 2, 'AYACUCHO': 2, 'LORETO': 2, 'AMAZONAS': 1, 'AREQUIPA': 1, 'JUNÍN': 1, 'PASCO': 1, 'SAN MARTÍN': 1})
+----------------------------------------
+codUbigeo:NO SE  textoDeFila: DISTRITO -- CORREGIR UBIGEOS SIN RELACIÓN
+CORRECCIÓN SIN ÉXITO [codUbigeo:NO SE   textFila:DISTRITO] UBICACIÓN SIN RELACIÓN
+----------------------------------------
+codUbigeo:140101 textoDeFila: CHICLAYO -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 140101 textoDeFila:CHICLAYO
+UBICACIÓN SIN RELACIÓN CORREGIDA: 140101 DEPA_BD: LAMBAYEQUE - DIST_BD: CHICLAYO
+----------------------------------------
+codUbigeo:140105 textoDeFila: JOSE LEONARDO ORTIZ -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 140105 textoDeFila:JOSE LEONARDO ORTIZ
+UBICACIÓN SIN RELACIÓN CORREGIDA: 140105 DEPA_BD: LAMBAYEQUE - DIST_BD: JOSE LEONARDO ORTIZ
+----------------------------------------
+codUbigeo:140106 textoDeFila: LA VICTORIA -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 140106 textoDeFila:LA VICTORIA
+UBICACIÓN SIN RELACIÓN CORREGIDA: 150115 DEPA_BD: LIMA - DIST_BD: LA VICTORIA
+----------------------------------------
+codUbigeo:140112 textoDeFila: PIMENTEL -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 140112 textoDeFila:PIMENTEL
+UBICACIÓN SIN RELACIÓN CORREGIDA: 140112 DEPA_BD: LAMBAYEQUE - DIST_BD: PIMENTEL
+----------------------------------------
+codUbigeo:140118 textoDeFila: POMALCA -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 140118 textoDeFila:POMALCA
+UBICACIÓN SIN RELACIÓN CORREGIDA: 140118 DEPA_BD: LAMBAYEQUE - DIST_BD: POMALCA
+----------------------------------------
+codUbigeo:130101 textoDeFila: TRUJILLO -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 130101 textoDeFila:TRUJILLO
+UBICACIÓN SIN RELACIÓN CORREGIDA: 130101 DEPA_BD: LA LIBERTAD - DIST_BD: TRUJILLO
+----------------------------------------
+codUbigeo:130102 textoDeFila: EL PORVENIR -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 130102 textoDeFila:EL PORVENIR
+UBICACIÓN SIN RELACIÓN CORREGIDA: 130102 DEPA_BD: LA LIBERTAD - DIST_BD: EL PORVENIR
+----------------------------------------
+codUbigeo:130103 textoDeFila: FLORENCIA DE MORA -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 130103 textoDeFila:FLORENCIA DE MORA
+UBICACIÓN SIN RELACIÓN CORREGIDA: 130103 DEPA_BD: LA LIBERTAD - DIST_BD: FLORENCIA DE MORA
+----------------------------------------
+codUbigeo:130105 textoDeFila: LA ESPERANZA -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 130105 textoDeFila:LA ESPERANZA
+UBICACIÓN SIN RELACIÓN CORREGIDA: 130105 DEPA_BD: LA LIBERTAD - DIST_BD: LA ESPERANZA
+----------------------------------------
+codUbigeo:130109 textoDeFila: SALAVERRY -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 130109 textoDeFila:SALAVERRY
+UBICACIÓN SIN RELACIÓN CORREGIDA: 130109 DEPA_BD: LA LIBERTAD - DIST_BD: SALAVERRY
+----------------------------------------
+codUbigeo:130111 textoDeFila: VICTOR LARCO HERRERA -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 130111 textoDeFila:VICTOR LARCO HERRERA
+UBICACIÓN SIN RELACIÓN CORREGIDA: 130111 DEPA_BD: LA LIBERTAD - DIST_BD: VICTOR LARCO HERRERA
+----------------------------------------
+codUbigeo:200101 textoDeFila: PIURA -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 200101 textoDeFila:PIURA
+UBICACIÓN SIN RELACIÓN CORREGIDA: 200101 DEPA_BD: PIURA - DIST_BD: PIURA
+----------------------------------------
+codUbigeo:200104 textoDeFila: CASTILLA -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 200104 textoDeFila:CASTILLA
+UBICACIÓN SIN RELACIÓN CORREGIDA: 200104 DEPA_BD: PIURA - DIST_BD: CASTILLA
+----------------------------------------
+codUbigeo:200105 textoDeFila: CATACAOS -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 200105 textoDeFila:CATACAOS
+UBICACIÓN SIN RELACIÓN CORREGIDA: 200105 DEPA_BD: PIURA - DIST_BD: CATACAOS
+----------------------------------------
+codUbigeo:150801 textoDeFila: HUACHO -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 150801 textoDeFila:HUACHO
+UBICACIÓN SIN RELACIÓN CORREGIDA: 150801 DEPA_BD: LIMA - DIST_BD: HUACHO
+----------------------------------------
+codUbigeo:150805 textoDeFila: HUALMAY -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 150805 textoDeFila:HUALMAY
+UBICACIÓN SIN RELACIÓN CORREGIDA: 150805 DEPA_BD: LIMA - DIST_BD: HUALMAY
+----------------------------------------
+codUbigeo:150601 textoDeFila: HUARAL -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 150601 textoDeFila:HUARAL
+UBICACIÓN SIN RELACIÓN CORREGIDA: 150601 DEPA_BD: LIMA - DIST_BD: HUARAL
+----------------------------------------
+codUbigeo:150605 textoDeFila: CHANCAY -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 150605 textoDeFila:CHANCAY
+UBICACIÓN SIN RELACIÓN CORREGIDA: 150605 DEPA_BD: LIMA - DIST_BD: CHANCAY
+----------------------------------------
+codUbigeo:150201 textoDeFila: BARRANCA -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 150201 textoDeFila:BARRANCA
+UBICACIÓN SIN RELACIÓN CORREGIDA: 150201 DEPA_BD: LIMA - DIST_BD: BARRANCA
+----------------------------------------
+codUbigeo:021801 textoDeFila: CHIMBOTE -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 021801 textoDeFila:CHIMBOTE
+UBICACIÓN SIN RELACIÓN CORREGIDA: 021801 DEPA_BD: ANCASH - DIST_BD: CHIMBOTE
+----------------------------------------
+codUbigeo:021809 textoDeFila: NUEVO CHIMBOTE -- CORREGIR UBIGEOS SIN RELACIÓN
+UBICACIÓN SIN RELACIÓN CON DEMÁS UBIGEOS: 021809 textoDeFila:NUEVO CHIMBOTE
+UBICACIÓN SIN RELACIÓN CORREGIDA: 021809 DEPA_BD: ANCASH - DIST_BD: NUEVO CHIMBOTE
+ :::::::: FIN: CORREGIR UBICACIONES SIN RELACIÓN CON LOS DEMÁS UBIGEOS ::::::::
+
+********* BUSQ UBICACIONES Y ALMACENAR INFO TARIFARIA (codURL:306582) EN BD - INICIO ********
+-------------------------------------------------------------
+ubigeoDist: NO SE  :: textoFila: DISTRITO - ALMACENAR INFO
+ERROR: NO SE ENCONTRÓ UBIGEO EN BD - 1ra BÚSQUEDA
+2da BUSQ: NINGÚN RESULTADO con ubigeoCorregido
+3ra BUSQ: NINGÚN RESULTADO con ubigeoCorregido
+-------------------------------------------------------------
+ubigeoDist: 140101 :: textoFila: CHICLAYO - ALMACENAR INFO
+TEXTO COPIA CHICLAYO
+DIST_BD CHICLAYO
+[1ra BUSQ][1] DIST_BD_noEspacios (CHICLAYO) encontrado dentro de textoFila (CHICLAYO)
+1ra BUSQ: se encontró UBIGEO_BD[140101] y su DIST_BD[CHICLAYO] coincide con textoFila [CHICLAYO] reportado
+BUSQ EN BD OK: [ubigeoDist: 140101 :: CHICLAYO] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 140105 :: textoFila: JOSE LEONARDO ORTIZ - ALMACENAR INFO
+TEXTO COPIA JOSE LEONARDO ORTIZ
+DIST_BD JOSE LEONARDO ORTIZ
+[1ra BUSQ][1] DIST_BD_noEspacios (JOSELEONARDOORTIZ) encontrado dentro de textoFila (JOSE LEONARDO ORTIZ)
+1ra BUSQ: se encontró UBIGEO_BD[140105] y su DIST_BD[JOSE LEONARDO ORTIZ] coincide con textoFila [JOSE LEONARDO ORTIZ] reportado
+BUSQ EN BD OK: [ubigeoDist: 140105 :: JOSE LEONARDO ORTIZ] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 150115 :: textoFila: LA VICTORIA - ALMACENAR INFO
+TEXTO COPIA LA VICTORIA
+DIST_BD LA VICTORIA
+[1ra BUSQ][1] DIST_BD_noEspacios (LAVICTORIA) encontrado dentro de textoFila (LA VICTORIA)
+1ra BUSQ: se encontró UBIGEO_BD[150115] y su DIST_BD[LA VICTORIA] coincide con textoFila [LA VICTORIA] reportado
+BUSQ EN BD OK: [ubigeoDist: 150115 :: LA VICTORIA] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 140112 :: textoFila: PIMENTEL - ALMACENAR INFO
+TEXTO COPIA PIMENTEL
+DIST_BD PIMENTEL
+[1ra BUSQ][1] DIST_BD_noEspacios (PIMENTEL) encontrado dentro de textoFila (PIMENTEL)
+1ra BUSQ: se encontró UBIGEO_BD[140112] y su DIST_BD[PIMENTEL] coincide con textoFila [PIMENTEL] reportado
+BUSQ EN BD OK: [ubigeoDist: 140112 :: PIMENTEL] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 140118 :: textoFila: POMALCA - ALMACENAR INFO
+TEXTO COPIA POMALCA
+DIST_BD POMALCA
+[1ra BUSQ][1] DIST_BD_noEspacios (POMALCA) encontrado dentro de textoFila (POMALCA)
+1ra BUSQ: se encontró UBIGEO_BD[140118] y su DIST_BD[POMALCA] coincide con textoFila [POMALCA] reportado
+BUSQ EN BD OK: [ubigeoDist: 140118 :: POMALCA] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 130101 :: textoFila: TRUJILLO - ALMACENAR INFO
+TEXTO COPIA TRUJILLO
+DIST_BD TRUJILLO
+[1ra BUSQ][1] DIST_BD_noEspacios (TRUJILLO) encontrado dentro de textoFila (TRUJILLO)
+1ra BUSQ: se encontró UBIGEO_BD[130101] y su DIST_BD[TRUJILLO] coincide con textoFila [TRUJILLO] reportado
+BUSQ EN BD OK: [ubigeoDist: 130101 :: TRUJILLO] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 130102 :: textoFila: EL PORVENIR - ALMACENAR INFO
+TEXTO COPIA EL PORVENIR
+DIST_BD EL PORVENIR
+[1ra BUSQ][1] DIST_BD_noEspacios (ELPORVENIR) encontrado dentro de textoFila (EL PORVENIR)
+1ra BUSQ: se encontró UBIGEO_BD[130102] y su DIST_BD[EL PORVENIR] coincide con textoFila [EL PORVENIR] reportado
+BUSQ EN BD OK: [ubigeoDist: 130102 :: EL PORVENIR] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 130103 :: textoFila: FLORENCIA DE MORA - ALMACENAR INFO
+TEXTO COPIA FLORENCIA DE MORA
+DIST_BD FLORENCIA DE MORA
+[1ra BUSQ][1] DIST_BD_noEspacios (FLORENCIADEMORA) encontrado dentro de textoFila (FLORENCIA DE MORA)
+1ra BUSQ: se encontró UBIGEO_BD[130103] y su DIST_BD[FLORENCIA DE MORA] coincide con textoFila [FLORENCIA DE MORA] reportado
+BUSQ EN BD OK: [ubigeoDist: 130103 :: FLORENCIA DE MORA] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 130105 :: textoFila: LA ESPERANZA - ALMACENAR INFO
+TEXTO COPIA LA ESPERANZA
+DIST_BD LA ESPERANZA
+[1ra BUSQ][1] DIST_BD_noEspacios (LAESPERANZA) encontrado dentro de textoFila (LA ESPERANZA)
+1ra BUSQ: se encontró UBIGEO_BD[130105] y su DIST_BD[LA ESPERANZA] coincide con textoFila [LA ESPERANZA] reportado
+BUSQ EN BD OK: [ubigeoDist: 130105 :: LA ESPERANZA] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 130109 :: textoFila: SALAVERRY - ALMACENAR INFO
+TEXTO COPIA SALAVERRY
+DIST_BD SALAVERRY
+[1ra BUSQ][1] DIST_BD_noEspacios (SALAVERRY) encontrado dentro de textoFila (SALAVERRY)
+1ra BUSQ: se encontró UBIGEO_BD[130109] y su DIST_BD[SALAVERRY] coincide con textoFila [SALAVERRY] reportado
+BUSQ EN BD OK: [ubigeoDist: 130109 :: SALAVERRY] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 130111 :: textoFila: VICTOR LARCO HERRERA - ALMACENAR INFO
+TEXTO COPIA VICTOR LARCO HERRERA
+DIST_BD VICTOR LARCO HERRERA
+[1ra BUSQ][1] DIST_BD_noEspacios (VICTORLARCOHERRERA) encontrado dentro de textoFila (VICTOR LARCO HERRERA)
+1ra BUSQ: se encontró UBIGEO_BD[130111] y su DIST_BD[VICTOR LARCO HERRERA] coincide con textoFila [VICTOR LARCO HERRERA] reportado
+BUSQ EN BD OK: [ubigeoDist: 130111 :: VICTOR LARCO HERRERA] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 200101 :: textoFila: PIURA - ALMACENAR INFO
+TEXTO COPIA PIURA
+DIST_BD PIURA
+[1ra BUSQ][1] DIST_BD_noEspacios (PIURA) encontrado dentro de textoFila (PIURA)
+1ra BUSQ: se encontró UBIGEO_BD[200101] y su DIST_BD[PIURA] coincide con textoFila [PIURA] reportado
+BUSQ EN BD OK: [ubigeoDist: 200101 :: PIURA] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 200104 :: textoFila: CASTILLA - ALMACENAR INFO
+TEXTO COPIA CASTILLA
+DIST_BD CASTILLA
+[1ra BUSQ][1] DIST_BD_noEspacios (CASTILLA) encontrado dentro de textoFila (CASTILLA)
+1ra BUSQ: se encontró UBIGEO_BD[200104] y su DIST_BD[CASTILLA] coincide con textoFila [CASTILLA] reportado
+BUSQ EN BD OK: [ubigeoDist: 200104 :: CASTILLA] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 200105 :: textoFila: CATACAOS - ALMACENAR INFO
+TEXTO COPIA CATACAOS
+DIST_BD CATACAOS
+[1ra BUSQ][1] DIST_BD_noEspacios (CATACAOS) encontrado dentro de textoFila (CATACAOS)
+1ra BUSQ: se encontró UBIGEO_BD[200105] y su DIST_BD[CATACAOS] coincide con textoFila [CATACAOS] reportado
+BUSQ EN BD OK: [ubigeoDist: 200105 :: CATACAOS] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 150801 :: textoFila: HUACHO - ALMACENAR INFO
+TEXTO COPIA HUACHO
+DIST_BD HUACHO
+[1ra BUSQ][1] DIST_BD_noEspacios (HUACHO) encontrado dentro de textoFila (HUACHO)
+1ra BUSQ: se encontró UBIGEO_BD[150801] y su DIST_BD[HUACHO] coincide con textoFila [HUACHO] reportado
+BUSQ EN BD OK: [ubigeoDist: 150801 :: HUACHO] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 150805 :: textoFila: HUALMAY - ALMACENAR INFO
+TEXTO COPIA HUALMAY
+DIST_BD HUALMAY
+[1ra BUSQ][1] DIST_BD_noEspacios (HUALMAY) encontrado dentro de textoFila (HUALMAY)
+1ra BUSQ: se encontró UBIGEO_BD[150805] y su DIST_BD[HUALMAY] coincide con textoFila [HUALMAY] reportado
+BUSQ EN BD OK: [ubigeoDist: 150805 :: HUALMAY] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 150601 :: textoFila: HUARAL - ALMACENAR INFO
+TEXTO COPIA HUARAL
+DIST_BD HUARAL
+[1ra BUSQ][1] DIST_BD_noEspacios (HUARAL) encontrado dentro de textoFila (HUARAL)
+1ra BUSQ: se encontró UBIGEO_BD[150601] y su DIST_BD[HUARAL] coincide con textoFila [HUARAL] reportado
+BUSQ EN BD OK: [ubigeoDist: 150601 :: HUARAL] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 150605 :: textoFila: CHANCAY - ALMACENAR INFO
+TEXTO COPIA CHANCAY
+DIST_BD CHANCAY
+[1ra BUSQ][1] DIST_BD_noEspacios (CHANCAY) encontrado dentro de textoFila (CHANCAY)
+1ra BUSQ: se encontró UBIGEO_BD[150605] y su DIST_BD[CHANCAY] coincide con textoFila [CHANCAY] reportado
+BUSQ EN BD OK: [ubigeoDist: 150605 :: CHANCAY] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 150201 :: textoFila: BARRANCA - ALMACENAR INFO
+TEXTO COPIA BARRANCA
+DIST_BD BARRANCA
+[1ra BUSQ][1] DIST_BD_noEspacios (BARRANCA) encontrado dentro de textoFila (BARRANCA)
+1ra BUSQ: se encontró UBIGEO_BD[150201] y su DIST_BD[BARRANCA] coincide con textoFila [BARRANCA] reportado
+BUSQ EN BD OK: [ubigeoDist: 150201 :: BARRANCA] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 021801 :: textoFila: CHIMBOTE - ALMACENAR INFO
+TEXTO COPIA CHIMBOTE
+DIST_BD CHIMBOTE
+[1ra BUSQ][1] DIST_BD_noEspacios (CHIMBOTE) encontrado dentro de textoFila (CHIMBOTE)
+1ra BUSQ: se encontró UBIGEO_BD[021801] y su DIST_BD[CHIMBOTE] coincide con textoFila [CHIMBOTE] reportado
+BUSQ EN BD OK: [ubigeoDist: 021801 :: CHIMBOTE] - infoAGuardar: RazSocial|Tecno|306582
+-------------------------------------------------------------
+ubigeoDist: 021809 :: textoFila: NUEVO CHIMBOTE - ALMACENAR INFO
+TEXTO COPIA NUEVO CHIMBOTE
+DIST_BD NUEVO CHIMBOTE
+[1ra BUSQ][1] DIST_BD_noEspacios (NUEVOCHIMBOTE) encontrado dentro de textoFila (NUEVO CHIMBOTE)
+1ra BUSQ: se encontró UBIGEO_BD[021809] y su DIST_BD[NUEVO CHIMBOTE] coincide con textoFila [NUEVO CHIMBOTE] reportado
+BUSQ EN BD OK: [ubigeoDist: 021809 :: NUEVO CHIMBOTE] - infoAGuardar: RazSocial|Tecno|306582
+********* BUSQ UBICACIONES Y ALMACENAR INFO TARIFARIA (codURL:306582) EN BD - FIN ********
+
+====================================================================
+Excel creado exitosamente
+Ruta: DISPO COMERCIAL DISTRITAL.xlsx
+====================================================================
+Excel final: 
+DISPO COMERCIAL --- RECOPILACIÓN COMPLETA.xlsx
+==================================================
+TIEMPO DE EJECUCIÓN:
+ 	5.1 segundos
+ 	0.08 minutos
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+                                                                                             FIN DEL PROGRAMA                                                                                             
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
